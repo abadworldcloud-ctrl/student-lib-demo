@@ -1,0 +1,2 @@
+# student-lib-demo
+library
